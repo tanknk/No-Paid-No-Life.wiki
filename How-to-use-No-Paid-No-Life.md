@@ -29,7 +29,7 @@ How to use No Paid No Life
 
 	ถ้าเรากรอกไม่ตรงระบบจะแจ้งเตือนพร้อมให้เรากดปุ่มใดๆเพื่อทำงานต่อ ในกรณีให้เราเลือกสมัครใหม่
 
-	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/6.png)
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/6.png)
 
 4.หากเรากรอกทุกอย่างครบถ้วนดีแล้วระบบจะถามขึ้นมาว่าเราแน่ใจหรือไม่ที่จะสมัครด้วยชื่อและพาสเวิร์ดนี้
 
