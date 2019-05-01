@@ -29,7 +29,7 @@ How to use No Paid No Life
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/6.png)
 
-	ถ้าเรากรอกรหัสผ่านไม่ตรงกัน ระบบจะแจ้งเตือนพร้อมให้เรากดปุ่มใดๆก็ได้เพื่อทำงานต่อ ในกรณีนี้ให้เราเลือกสมัครสมาชิกใหม่
+	ถ้าเรากรอกรหัสผ่านไม่ตรงกัน ระบบจะแจ้งเตือนพร้อมให้เรากดปุ่มใดๆก็ได้เพื่อทำงานต่อ<br>ในกรณีนี้ให้เราเลือกสมัครสมาชิกใหม่
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/7.png)
 
