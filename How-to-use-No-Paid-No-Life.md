@@ -18,21 +18,27 @@ How to use No Paid No Life
 	ใหม่อีกครั้งให้เราทำการเริ่มต้นสมัครใหม่
 	
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/3.png)
+
 2.กรอก password โดยมีความยาวไม่เกิน 10 ตัว โดยพาสเวิร์ดจะประกอบไปด้วยตัวเลขกับตัวอักษรเท่านั้น
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/4.png)
+
 3. ให้เราทำการกรอกพาสเวิร์ดใหม่อีกครั้ง
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/5.png)
+
 	ถ้าเรากรอกไม่ตรงระบบจะแจ้งเตือนพร้อมให้เรากดปุ่มใดๆเพื่อทำงานต่อ ในกรณีให้เราเลือกสมัครใหม่
 
 	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/6.png)
+
 4.หากเรากรอกทุกอย่างครบถ้วนดีแล้วระบบจะถามขึ้นมาว่าเราแน่ใจหรือไม่ที่จะสมัครด้วยชื่อและพาสเวิร์ดนี้
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/7.png)
+
 	หากแน่ใจให้กด 1 แล้วการสมัครจะสำเร็จดังภาพ ให้เรากดปุ่มใดๆเพื่อดำเนินการต่อ 
 
  	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/8.png)
+
 
 	หากไม่แน่ใจให้กด 2 ระบบจะทำการพาเราไปที่หน้าเริ่มต้นอีกครั้ง	
 
