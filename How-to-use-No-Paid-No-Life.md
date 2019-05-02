@@ -1,6 +1,6 @@
 โดยบทความนี้จะมาสอนวิธีการใช้งานโปรแกรมบันทึกรายรับ-รายจ่ายนี้อย่างละเอียดครับ ขอให้เพลิดเพลินกับการใช้โปรแกรมนี้กันนะครับ ^_^<br>
 * [REGISTER](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#register)
-* [LOGIN](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#login)
+* [LOG IN](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#log-in)
 * [HOW TO USE](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#how-to-use)
 1. [View Transactions](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#view-transactions)
 2. [Add Transaction](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#add-transaction)
@@ -46,7 +46,7 @@
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/8.png)
 
 หากไม่แน่ใจให้กด 2 ระบบจะทำการพาเราไปที่หน้าเริ่มต้นอีกครั้ง<br><br>
-# Login
+# Log in
 ต่อไปเราจะมาพูดเรื่องการเข้าสู่ระบบของโปรแกรมนี้ ซึ่งมีขั้นตอนดังต่อไปนี้
 	
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/9.png)
