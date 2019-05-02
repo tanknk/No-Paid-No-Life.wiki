@@ -67,28 +67,29 @@ How to use No Paid No Life<br>
 เมื่อกรอกข้อมูลทั้งหมดสำเร็จก็จะมาถึงส่วนการใช้งานจริงกันบ้าง
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/14.png)
+
 ในส่วนแรกจะเป็นส่วนแสดงสถานะการเงินโดยแบ่งได้เป็น 3 ประเภทได้แก่<br>
  - รายรับ
  - รายจ่าย
  - ยอดเงินคงเหลือ
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/15.png)
+
 ในส่วนที่ 2 จะเป็นส่วนของการเลือกใช้งานฟังก์ชั่นต่างๆของโปรแกรม<br>
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/16.png)
-1.View Transactions จะเป็นการเรียกดูธุรกรรมทางการเงินของเราโดยเราสามารถเลือกดูรายการธุรกรรมของเดือนปัจจุบัน (Current month)<br>
-หรือระบุเดือนที่เราต้องการจะดูได้ (Specific month)
 
-![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/17.png)
-หากเราเลือก Current month ก็จะปรากฏธุรกรรมทางการเงินในเดือนนี้ของเราขึ้นมา 
-เนื่องจากเรายังไม่ได้เพิ่มธุรกรรมทางการเงินใดๆ จึงแสดงออกมาเป็น No transaction
+1.View Transactions จะเป็นการเรียกดูธุรกรรมทางการเงินของเราโดยเราสามารถเลือกดูรายการธุรกรรมของ<br>เดือนปัจจุบัน (Current month)
+หรือระบุเดือนที่เราต้องการจะดูได้ (Specific month)
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/18.png)
 
-หากเราเลือก Specific month ก็จะปรากฏหน้าให้เรากรอกปีและเดือนที่ต้องการจะดู โดยเราจะต้องกรอกตามแบบฟอร์มคือ<br>
-YYYY-MM เช่น 2018-01, 2019-10 ผลจะออกมาดังนี้
+หากเราเลือก Current month ก็จะปรากฏธุรกรรมทางการเงินในเดือนนี้ของเราขึ้นมา เนื่องจากเรายังไม่ได้เพิ่ม<br>ธุรกรรมทางการเงินใดๆ ระบบจึงแสดงออกมาเป็น No transaction
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/20.png)
+
+หากเราเลือก Specific month ก็จะปรากฏหน้าให้เรากรอกปีและเดือนที่ต้องการจะดู โดยเราจะต้องกรอกตาม<br>แบบฟอร์มคือ
+YYYY-MM เช่น 2018-01, 2019-10 ผลจะออกมาดังรูปภาพข้างบน
 
 ต่อมาในส่วนของการเพิ่มธุรกรรม
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/19.png)
