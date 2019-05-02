@@ -109,16 +109,20 @@ YYYY-MM เช่น 2018-01, 2019-10 ผลจะออกมาดังรู
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/23.png)
 
-ต่อมาให้เรากรอกจำนวนเงินที่เราได้รับ<br><br>
+สมมติว่าเราต้องการจะเพิ่มรายรับจากการที่ได้เงินเดือนมา จึงเลือกหมวด Salary แล้วระบบจะให้เรากรอกจำนวนเงินที่เราต้องการจะบันทึก
 	
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/24.png)
 
-ในส่วนของ note เราสามารถ note ข้อความต่างๆแนบไปกับ
-	กิจกรรมของเราได้ โดยหากไม่ต้องการบันทึกสามารถใส่เครื่องหมาย - แทนได้
-	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/24.png)
-	ต่อมาให้เลือกวันเดือนปีที่ธุรกรรมนี้เกิดขึ้น โดยจะต้องใส่ตามรูปแบบคือ YYYY-MM-DD เช่น 2019-05-01
-	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/25.png)
-	หากมีข้อความขึ้นให้เรากดปุ่มใดๆเพื่อดำเนินการต่อ นั่นหมายถึงเราทำการเพิ่มธุรกรรมสำเร็จ
-	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/26.png)
+ในส่วนของ note เราสามารถบันทึกข้อความต่างๆแนบไปกับธุรกรรมทางการเงินของเราได้<br>โดยหากไม่ต้องการบันทึกสามารถใส่เครื่องหมาย - แทนได้
+	
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/25.png)
+
+ต่อมาให้เลือกวันเดือนปีที่ธุรกรรมนี้เกิดขึ้น โดยจะต้องใส่ตามรูปแบบคือ YYYY-MM-DD เช่น 2019-05-01
+
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/26.png)
+
+หากมีข้อความขึ้นให้เรากดปุ่มใดๆเพื่อดำเนินการต่อ นั่นหมายถึงเราทำการเพิ่มธุรกรรมสำเร็จแล้วนั่นเอง
+
 	note-ในส่วนนี้เราสามารถไปเช็คธุรกรรมที่เราทำการเพิ่มได้โดยเลือก 1. แบบที่ขั้นตอนที่แล้วได้กล่าวไป
 	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/27.png)
 หากเป็นรายจ่ายก็ให้เลือกกด 2 โดยวิธีการจะเหมือนกับการเพิ่มรายรับทุกอย่าง
