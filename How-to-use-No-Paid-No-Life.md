@@ -3,8 +3,8 @@
 * [LOGIN](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#login)
 * [HOW TO USE](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#how-to-use)
 1. [View Transactions](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#view-transactions)
-2. [Add Transaction](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#add-transactions)
-3. [Edit Transaction](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#edit-transactions)
+2. [Add Transaction](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#add-transaction)
+3. [Edit Transaction](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#edit-transaction)
 4. [View Report](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#view-report)
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/1.png)
