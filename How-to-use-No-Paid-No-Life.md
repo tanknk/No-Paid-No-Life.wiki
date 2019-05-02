@@ -77,6 +77,8 @@ How to use No Paid No Life<br>
 
 ในส่วนที่ 2 จะเป็นส่วนของการเลือกใช้งานฟังก์ชั่นต่างๆของโปรแกรม<br>
 
+## View Transactions
+
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/16.png)
 
 1.View Transactions จะเป็นการเรียกดูธุรกรรมทางการเงินของเราโดยเราสามารถเลือกดูรายการธุรกรรมของ<br>เดือนปัจจุบัน (Current month)
@@ -91,16 +93,26 @@ How to use No Paid No Life<br>
 หากเราเลือก Specific month ก็จะปรากฏหน้าให้เรากรอกปีและเดือนที่ต้องการจะดู โดยเราจะต้องกรอกตาม<br>แบบฟอร์มคือ
 YYYY-MM เช่น 2018-01, 2019-10 ผลจะออกมาดังรูปภาพข้างบน
 
-ต่อมาในส่วนของการเพิ่มธุรกรรม
+## Add Transaction
+
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/19.png)
-จะเป็นหน้าให้เราเลือกว่ากิจกรรมที่เราจะทำการเพิ่มเป็น รายรับ หรือ รายจ่าย
+
+2.Add Transaction จะเป็นการเพิ่มธุรกรรมทางการเงินของเรา
+
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/21.png)
-หากเป็นรายรับให้กด 1
-	จะปรากฏหมวดหมู่พื้นฐานให้เลือกดังนี้
-	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/22.png)
-	ต่อมาให้เรากรอกจำนวนเงินที่เราได้รับ
-	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/23.png)
-	ในส่วนของ note เราสามารถ note ข้อความต่างๆแนบไปกับ
+
+ระบบจะให้เราเลือกว่าธุรกรรมทางการเงินที่เราต้องการจะเพิ่มเป็น รายรับ (Income) หรือ รายจ่าย (Expense)
+
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/22.png)
+
+หากเป็นรายรับให้กด 1 จะปรากฏหมวดหมู่พื้นฐานให้เลือกดังนี้
+
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/23.png)
+
+ต่อมาให้เรากรอกจำนวนเงินที่เราได้รับ<br><br>
+	
+
+ในส่วนของ note เราสามารถ note ข้อความต่างๆแนบไปกับ
 	กิจกรรมของเราได้ โดยหากไม่ต้องการบันทึกสามารถใส่เครื่องหมาย - แทนได้
 	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/24.png)
 	ต่อมาให้เลือกวันเดือนปีที่ธุรกรรมนี้เกิดขึ้น โดยจะต้องใส่ตามรูปแบบคือ YYYY-MM-DD เช่น 2019-05-01
