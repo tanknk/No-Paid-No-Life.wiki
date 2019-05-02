@@ -1,6 +1,11 @@
-How to use No Paid No Life<br>
-โดยบทความนี้จะมาสอนวิธีการใช้งานโปรแกรมบันทึกรายรับ-รายจ่ายนี้อย่างละเอียดครับ ขอให้เพลิดเพลินกับการใช้โปรแกรมนี้กันนะครับ ^_^
-
+โดยบทความนี้จะมาสอนวิธีการใช้งานโปรแกรมบันทึกรายรับ-รายจ่ายนี้อย่างละเอียดครับ ขอให้เพลิดเพลินกับการใช้โปรแกรมนี้กันนะครับ ^_^<br>
+* [REGISTER](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#register)
+* [LOGIN](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#login)
+* [HOW TO USE](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#how-to-use)
+1. [View Transactions](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#view-transactions)
+2. [Add Transaction](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#add-transactions)
+3. [Edit Transaction](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#edit-transactions)
+4. [View Report](https://github.com/tanknk/No-Paid-No-Life/wiki/How-to-use-No-Paid-No-Life/#view-report)
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/1.png)
 
