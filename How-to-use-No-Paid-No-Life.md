@@ -147,21 +147,36 @@ YYYY-MM เช่น 2018-01, 2019-10 ผลจะออกมาดังรู
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/31.png)
 
 โดยข้อมูลที่เราสามารถแก้ได้จะมีดังนี้<br>
- - วันเดือนปีที่ทำธุรกรรม
- - จำนวนเงิน
- - หมวดหมู่
- - ข้อความที่บันทึกไว้กับธุรกรรม<br>
-และหากเราทำการแก้ไขสำเร็จหรือไม่ต้องการจะแก้ไขให้เราเลือก 0 เพื่อทำการบันทึก
+ * วันเดือนปีที่ทำธุรกรรม
+ * จำนวนเงิน
+ * หมวดหมู่
+ * ข้อความที่บันทึกไว้กับธุรกรรม<br>
+ * หากเราทำการแก้ไขสำเร็จหรือไม่ต้องการจะแก้ไขให้เราเลือก 0 เพื่อทำการบันทึก
 	
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/32.png)
 
-<br><br>ในที่นี้จะยกตัวอย่างการแก้ไข category ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/32.png)
-	เราลองเปลี่ยนจากรายรับมาเป็นรายจ่ายกันดู ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/33.png)
-	ก็จะปรากฏหมวดหมู่ของรายจ่ายให้เราเลือก ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/34.png)
-	เมื่อเราทำการแก้แล้วก็จะปรากฏตัวอย่างให้เราดู ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/35.png)
-	หากเป็นไปตามที่ต้องการแล้วให้เลือก 0 เพื่อเป็นการ save ข้อมูล
-	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/36.png) ก็จะขึ้นให้เรากดปุ่มใดๆเป็นอันเสร็จสิ้น
-	note1- จะเห็นได้ว่าในส่วนของ overall เราได้เกิดการเปลี่ยนแปลง
-		![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/37.png)
+ในที่นี้จะยกตัวอย่างเป็นการแก้ไข Category 
+
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/33.png)
+
+เราลองเปลี่ยนจากรายรับมาเป็นรายจ่ายกันดู
+
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/34.png)
+
+ระบบก็จะปรากฏหมวดหมู่ของรายจ่ายให้เราเลือกใหม่
+
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/35.png)
+
+เมื่อเราทำการแก้แล้วก็จะปรากฏตัวอย่างให้เราดู !
+
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/36.png) ก็จะขึ้นให้เรากดปุ่มใดๆเป็นอันเสร็จสิ้น
+
+หากเป็นไปตามที่ต้องการแล้วให้เลือก 0 เพื่อเป็นการ save ข้อมูล
+
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/37.png)
+
+> เราจะเห็นได้ว่าในส่วนของ Overall ของเราได้เกิดการเปลี่ยนแปลง
+## View Report
 ในส่วนสุดท้ายคือการดูรายงาน หรือภาพรวม
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/38.png) เมื่อเลือกเข้ามาเราจะพบกับหน้าจอ
 ที่ให้เราทำการเลือกปีและเดือน โดยเราสามารถดูเป็นรายปีหรือรายเดือนก็ได้
