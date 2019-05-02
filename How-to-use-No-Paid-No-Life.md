@@ -132,18 +132,24 @@ YYYY-MM เช่น 2018-01, 2019-10 ผลจะออกมาดังรู
 หากเป็นรายจ่ายก็ให้เลือกกด 2 โดยวิธีการจะเหมือนกับการเพิ่มรายรับทุกอย่าง แตกต่างกันที่หมวดหมู่พื้นฐานเท่านั้น<br><br>
 ## Edit Transaction
 
-รอรูป
+รอรูป<br>
 
-2.Edit Transaction จะเป็นการแก้ไขธุรกรรมทางการเงินของเราที่เคยเพิ่มไป<br>หากเราพิมพ์ข้อมูลผิดหรือต้องการจะเปลี่ยนก็สามารถแก้ไขได้ตลอด
+3.Edit Transaction จะเป็นการแก้ไขธุรกรรมทางการเงินของเราที่เคยเพิ่มไป<br>หากเราพิมพ์ข้อมูลผิดหรือต้องการจะเปลี่ยนก็สามารถแก้ไขได้ตลอด
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/41.png)
 
-เมื่อเข้ามาแล้วก็จะเจอกับหน้าเหมือนกับตอนที่เราทำการเพิ่มธุรกรรมเลย
-คือให้เราเลือกเดือน
+เราสามารถเลือกดูรายการธุรกรรมของเดือนปัจจุบัน (Current month) หรือระบุเดือนที่เราต้องการจะดูได้ (Specific month)
+
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/42.png)
-	ต่อมาคือการให้เราเลือกธุรกรรมที่เราต้องการจะแก้
-	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/30.png)
-	โดยข้อมูลที่เราสามารถแก้ได้จะมี ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/31.png)
+
+ต่อมาคือให้เราเลือกธุรกรรมทางการเงินที่เราต้องการจะแก้ไข
+
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/30.png)
+
+โดยข้อมูลที่เราสามารถแก้ได้จะมี 
+
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/31.png)
+
 	- วันเดือนปี
 	- จำนวนเงิน
 	- หมวดหมู่
