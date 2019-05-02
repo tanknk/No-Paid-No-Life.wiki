@@ -132,17 +132,13 @@ YYYY-MM เช่น 2018-01, 2019-10 ผลจะออกมาดังรู
 หากเป็นรายจ่ายก็ให้เลือกกด 2 โดยวิธีการจะเหมือนกับการเพิ่มรายรับทุกอย่าง แตกต่างกันที่หมวดหมู่พื้นฐานเท่านั้น<br><br>
 ## Edit Transaction
 
-![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/img1.png)
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/28.png)
 
 3.Edit Transaction จะเป็นการแก้ไขธุรกรรมทางการเงินของเราที่เคยเพิ่มไป<br>หากเราพิมพ์ข้อมูลผิดหรือต้องการจะเปลี่ยนก็สามารถแก้ไขได้ตลอด
 
-![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/41.png)
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/29.png)
 
 เราสามารถเลือกดูรายการธุรกรรมของเดือนปัจจุบัน (Current month) หรือระบุเดือนที่เราต้องการจะดูได้ (Specific month)
-
-![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/42.png)
-
-TEST
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/30.png)
 
@@ -150,13 +146,15 @@ TEST
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/31.png)
 
-โดยข้อมูลที่เราสามารถแก้ได้จะมี
-	- วันเดือนปี
-	- จำนวนเงิน
-	- หมวดหมู่
-	- ข้อความที่บันทึกไว้
-	และ หากเราทำการแก้ไขสำเร็จให้เลือก 0 เพื่อทำการบันทึก
-	ในที่นี้จะยกตัวอย่างการแก้ไข category ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/32.png)
+โดยข้อมูลที่เราสามารถแก้ได้จะมีดังนี้<br>
+ - วันเดือนปีที่ทำธุรกรรม
+ - จำนวนเงิน
+ - หมวดหมู่
+ - ข้อความที่บันทึกไว้กับธุรกรรม<br>
+และหากเราทำการแก้ไขสำเร็จหรือไม่ต้องการจะแก้ไขให้เราเลือก 0 เพื่อทำการบันทึก
+	
+
+<br><br>ในที่นี้จะยกตัวอย่างการแก้ไข category ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/32.png)
 	เราลองเปลี่ยนจากรายรับมาเป็นรายจ่ายกันดู ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/33.png)
 	ก็จะปรากฏหมวดหมู่ของรายจ่ายให้เราเลือก ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/34.png)
 	เมื่อเราทำการแก้แล้วก็จะปรากฏตัวอย่างให้เราดู ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/35.png)
