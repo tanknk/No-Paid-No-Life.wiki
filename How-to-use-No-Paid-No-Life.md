@@ -1,6 +1,7 @@
 How to use No Paid No Life<br>
 โดยบทความนี้จะมาสอนวิธีการใช้งานโปรแกรมบันทึกรายรับ-รายจ่ายนี้อย่างละเอียดครับ ขอให้เพลิดเพลินกับการใช้โปรแกรมนี้กันนะครับ ^_^
 
+
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/1.png)
 
 เมื่อเข้าโปรแกรมมาจะเจอกับหน้าจอหลัก พร้อมกับ 2 ทางเลือกคือ<br>
@@ -178,11 +179,12 @@ YYYY-MM เช่น 2018-01, 2019-10 ผลจะออกมาดังรู
 > เราจะเห็นได้ว่าในส่วนของ Overall ของเราได้เกิดการเปลี่ยนแปลง
 ## View Report
 
-![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/38.png) เมื่อเลือกเข้ามาเราจะพบกับหน้าจอ
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/38.png)
 
 4.View Report คือการดูผลสรุปหรือผลรายงานธุรกรรมทางการเงินของเราที่ได้เพิ่มลงในระบบ
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/39.png)
+
 ระบบจะให้เราทำการเลือกปีและเดือน โดยเราสามารถดูเป็นรายปีหรือรายเดือนก็ได้<br>
 หากต้องการดูเป็นรายปีให้กรอกในรูปแบบ YYYY เช่น 2019<br>
 หรือหากต้องการดูเป็นรายเดือนให้เรากรอกในรูปแบบ YYYY-MM เช่น 2019-05<br>
