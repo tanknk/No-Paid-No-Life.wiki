@@ -1,4 +1,4 @@
-How to use No Paid No Life
+How to use No Paid No Life<br>
 โดยบทความนี้จะมาสอนวิธีการใช้งานโปรแกรมบันทึกรายรับ-รายจ่ายนี้อย่างละเอียดครับ ขอให้เพลิดเพลินกับการใช้โปรแกรมนี้กันนะครับ ^_^
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/1.png)
@@ -41,43 +41,54 @@ How to use No Paid No Life
 
 หากไม่แน่ใจให้กด 2 ระบบจะทำการพาเราไปที่หน้าเริ่มต้นอีกครั้ง<br><br>
 # LOGIN
+ต่อไปเราจะมาพูดเรื่องการเข้าสู่ระบบของโปรแกรมนี้ ซึ่งมีขั้นตอนดังต่อไปนี้
 	
-ในส่วนต่อมาคือการล็อกอิน ในหน้าหลักให้เราพิมพ์ 2 แล้วกด ENTER
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/9.png)
 
-![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/9.png) ระบบจะมาเรามายังส่วนของการล็อกอิน
-ให้เราทำการกรอก username และ password ที่ได้สมัครไว้ลงไป
+1.ถ้าหากเราเคยใช้งานโปรแกรมหรือมีบัญชีผู้ใช้อยู่แล้ว ให้เราเราพิมพ์ 2 ในหน้าจอหลักของโปรแกรมแล้วกด ENTER<br>
+ระบบจะพามาที่หน้าของการเข้าสู่ระบบ
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/10.png)
-ต่อมาระบบจะให้เราเลือกหน่อยเงินของเราโดยมี USD/THB ให้เลือก
+
+2.ระบบจะมาเรามายังส่วนของการล็อกอินให้เราทำการกรอกชื่อผู้ใช้งานและรหัสผ่านที่ได้สมัครสมาชิกไว้ลงไป<br><br>
+# HOW TO USE
+หลังจากเข้าสู่ระบบสำเร็จ กรณีที่เราเข้าสู่ระบบครั้งแรกระบบจะให้เราตอบคำถามเล็กน้อยเพื่อเริ่มต้นการใช้งานโปรแกรม (ข้อ 1. และ 2.)
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/11.png)
-เมื่อทำการเลือกหน่วยเงินเสร็จ ลำดับต่อมาคือการกรอกเงินที่เหลืออยู่ปัจจุบัน
+
+1.ระบบจะให้เราเลือกหน่วยเงินของเราโดยมี USD/THB ให้เลือก (เลือกได้แค่ครั้งเดียวเท่านั้น)
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/12.png)
-เมื่อกรอกข้อมูลทั้งหมดสำเร็จก็จะมาถึงส่วนการใช้งานจริงกันบ้าง
+
+2.เมื่อทำการเลือกหน่วยเงินเสร็จ ลำดับต่อมาคือการกรอกเงินตั้งต้นที่เราต้องการจะเริ่มต้น
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/13.png)
 
-ในส่วนแรก ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/14.png)
-จะเป็นส่วนแสดงสถานะโดยรวม 3 อย่างได้แก่
+เมื่อกรอกข้อมูลทั้งหมดสำเร็จก็จะมาถึงส่วนการใช้งานจริงกันบ้าง
+
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/14.png)
+ในส่วนแรกจะเป็นส่วนแสดงสถานะการเงินโดยแบ่งได้เป็น 3 ประเภทได้แก่<br>
  - รายรับ
  - รายจ่าย
- - ที่คงเหลือ
+ - ยอดเงินคงเหลือ
 
-ในส่วนที่ 2 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/15.png)
-จะเป็นส่วนของการเลือกใช้งานฟังก์ชั่นต่างๆของโปรแกรม
-เริ่มจาก 1.ViewTransections
-![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/16.png) จะเป็นการเรียกดูธุรกรรมทางการเงินของเรา
-โดยเราสามารถเลือกดู เดือนปัจจุบัน (current month) หรือ ระบุเดือนได้ (specific month)
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/15.png)
+ในส่วนที่ 2 จะเป็นส่วนของการเลือกใช้งานฟังก์ชั่นต่างๆของโปรแกรม<br>
+
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/16.png)
+1.View Transactions จะเป็นการเรียกดูธุรกรรมทางการเงินของเราโดยเราสามารถเลือกดูรายการธุรกรรมของเดือนปัจจุบัน (Current month)<br>
+หรือระบุเดือนที่เราต้องการจะดูได้ (Specific month)
+
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/17.png)
-	หากเราเลือก current month ก็จะปรากฏธุรกรรมางด้านการเงินเดือนนี้ของเราขึ้นมา 
-	เนื่องจากเรายังไม่ได้เพิ่มธุรกรรมทางการเงินใดๆ จึงแสดงออกมาเป็น No transaction
-	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/18.png)
+หากเราเลือก Current month ก็จะปรากฏธุรกรรมทางการเงินในเดือนนี้ของเราขึ้นมา 
+เนื่องจากเรายังไม่ได้เพิ่มธุรกรรมทางการเงินใดๆ จึงแสดงออกมาเป็น No transaction
 
-	หากเราเลือก specific month ก็จะปรากฏหน้าให้เรากรอกปีและเดือนที่ต้องการจะดู
-	โดยเราจะต้องกรอกตามแบบฟอร์มคือ YYYY-MM เช่น 2018-01, 2019-10
-	ผลจะออกมาดังนี้
-	![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/20.png)
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/18.png)
+
+หากเราเลือก Specific month ก็จะปรากฏหน้าให้เรากรอกปีและเดือนที่ต้องการจะดู โดยเราจะต้องกรอกตามแบบฟอร์มคือ<br>
+YYYY-MM เช่น 2018-01, 2019-10 ผลจะออกมาดังนี้
+
+![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/20.png)
 
 ต่อมาในส่วนของการเพิ่มธุรกรรม
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/19.png)
