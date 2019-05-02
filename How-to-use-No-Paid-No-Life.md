@@ -142,14 +142,15 @@ YYYY-MM เช่น 2018-01, 2019-10 ผลจะออกมาดังรู
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/42.png)
 
-ต่อมาคือให้เราเลือกธุรกรรมทางการเงินที่เราต้องการจะแก้ไข
+TEST
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/30.png)
 
-โดยข้อมูลที่เราสามารถแก้ได้จะมี 
+ต่อมาคือให้เราเลือกธุรกรรมทางการเงินที่เราต้องการจะแก้ไข
 
 ![](https://github.com/tanknk/No-Paid-No-Life/blob/master/images/howto/31.png)
 
+โดยข้อมูลที่เราสามารถแก้ได้จะมี
 	- วันเดือนปี
 	- จำนวนเงิน
 	- หมวดหมู่
